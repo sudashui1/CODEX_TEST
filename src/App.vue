@@ -18,7 +18,7 @@
       <div class="hero-overlay"></div>
       <div class="hero-content">
         <p class="eyebrow">Seasonal Chinese Bistro</p>
-        <h1>城市里的四季餐桌</h1>
+        <h1>城市里的四季温馨餐桌</h1>
         <p class="hero-copy">
           禾庭用当季食材、炭火香气和松弛的服务，做一顿更适合认真吃、慢慢聊的好饭。
         </p>

@@ -53,19 +53,19 @@
         <article class="dish-card">
           <span class="dish-tag">招牌</span>
           <h3>桂花酒酿烤鸭胸</h3>
-          <p>脆皮鸭胸、酒酿桂花汁、烤小胡萝卜和醋。</p>
+          <p>鸭皮炙到微脆，配桂花酒酿酱汁、烤小胡萝卜与一抹米醋清香。</p>
           <strong>¥98</strong>
         </article>
         <article class="dish-card">
           <span class="dish-tag">时令</span>
           <h3>春笋雪菜黄鱼汤</h3>
-          <p>小火吊汤，鲜黄鱼片、春笋和雪菜收出清亮咸鲜。</p>
+          <p>黄鱼骨小火吊出清汤，春笋脆嫩，雪菜提鲜，入口清亮回甘。</p>
           <strong>¥96</strong>
         </article>
         <article class="dish-card">
           <span class="dish-tag">素食</span>
           <h3>炭烤菌菇饭</h3>
-          <p>云南菌菇、锅巴米饭、葱油和陈皮酱油，香气扎实。</p>
+          <p>多种云南菌菇炭火烘香，拌锅巴米饭、葱油和陈皮酱油，层次丰厚。</p>
           <strong>¥78</strong>
         </article>
       </div>
